@@ -863,3 +863,8 @@ body {
     font-size: 1.2em;
     white-space: nowrap;
 }
+.prices-sub {
+    color: #005484;
+    font-size: 1.3rem;
+    margin: 30px auto 15px;
+}
