@@ -832,6 +832,7 @@ body {
     text-transform: uppercase;
 }
 .prices-note {
+    font-size: 0.95rem;
     max-width: 720px;
     margin: 0 auto 20px;
     color: #333;
@@ -855,6 +856,7 @@ body {
     border-radius: 8px;
     text-align: left;
     color: #333;
+    font-size: 1.05rem;
 }
 .price-row strong {
     color: #005484;
