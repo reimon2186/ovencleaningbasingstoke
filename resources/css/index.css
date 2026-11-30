@@ -817,3 +817,47 @@ body {
         max-width: 48%;
     }
 }
+
+/* Prices */
+.prices {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 40px 20px;
+}
+.prices h2 {
+    font-size: clamp(1.2rem, 2.5vw, 2.5em);
+    font-weight: bold;
+    color: #005484;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+.prices-note {
+    max-width: 720px;
+    margin: 0 auto 20px;
+    color: #333;
+    line-height: 1.6;
+}
+.price-list {
+    list-style: none;
+    max-width: 720px;
+    margin: 0 auto 20px;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+}
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 20px;
+    border: 2px solid #d9c6a6;
+    border-radius: 8px;
+    text-align: left;
+    color: #333;
+}
+.price-row strong {
+    color: #005484;
+    font-size: 1.2em;
+    white-space: nowrap;
+}
