@@ -958,3 +958,9 @@ img {
     color: #555;
     font-size: 0.95rem;
 }
+
+/* Keep the homepage service photos the same shape */
+.service-image {
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
