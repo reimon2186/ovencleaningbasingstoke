@@ -13,6 +13,13 @@ export async function onRequest(context) {
     url.port = '';
     return Response.redirect(url.toString(), 301);
   }
+  // Search Console checks this exact address. Pages would otherwise redirect it
+  // to the version without .html, and Google's file check doesn't accept that.
+  if (url.pathname === '/google5ab2035b4d016e13.html') {
+    return new Response('google-site-verification: google5ab2035b4d016e13.html', {
+      headers: { 'content-type': 'text/html; charset=utf-8' },
+    });
+  }
   const response = await context.next();
   if (isPagesDev) {
     const marked = new Response(response.body, response);
