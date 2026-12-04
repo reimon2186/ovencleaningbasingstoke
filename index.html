@@ -10,6 +10,9 @@
     <link rel="stylesheet" href="resources/css/index.css?v=20261201c">
     <link rel="stylesheet" href="resources/css/nav.css?v=20261202">
     <link rel="stylesheet" href="resources/css/footer.css?v=20261202">
+    <link rel="stylesheet" href="resources/js/leaflet/leaflet.css">
+    <script src="resources/js/leaflet/leaflet.js" defer></script>
+    <script src="resources/js/coverage-map.js?v=2" defer></script>
 
     <script type="application/ld+json">
 {
@@ -392,6 +395,9 @@
             <section class="areas-covered" style="padding:3rem 1.6rem 4rem;text-align:center;">
                 <h2 style="font-size:clamp(2.4rem,4vw,3.2rem);margin:0 0 1rem;">Areas I cover</h2>
                 <p style="font-size:1.7rem;max-width:640px;margin:0 auto 2rem;line-height:1.5;">I'm based in Lychpit and clean ovens all over Basingstoke and the towns around it, with the same fixed prices everywhere and no travel charge.</p>
+                <div id="coverage-map" role="img" aria-label="Map of the area covered from Lychpit in Basingstoke, reaching Reading and Newbury to the north, Fleet to the east, Alton and Winchester to the south, and Andover to the west." style="width:100%;max-width:820px;height:440px;margin:0 auto 1rem;border-radius:10px;border:2px solid #d9c6a6;z-index:0;"></div>
+                <p style="font-size:1.5rem;color:#555;margin:0 auto 2.4rem;">The shaded area is roughly where I go. If you're near the edge, just ask.</p>
+                <style>.leaflet-tooltip.coverage-town{background:transparent;border:none;box-shadow:none;font-weight:600;font-size:12px;color:#222;padding:0;text-shadow:0 0 3px #fff,0 0 3px #fff}.leaflet-tooltip.coverage-town:before{display:none}.leaflet-tooltip.coverage-base{font-weight:700;color:#005484}</style>
                 <ul style="list-style:none;padding:0;margin:0 auto;display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;max-width:900px;">
                     <li style="margin:0;"><a href="oven-cleaning/basingstoke" style="display:inline-block;padding:.8rem 1.6rem;border:2px solid #005484;border-radius:30px;color:#005484;font-weight:bold;text-decoration:none;font-size:1.6rem;">Oven cleaning in Basingstoke</a></li>
                     <li style="margin:0;"><a href="oven-cleaning/hook" style="display:inline-block;padding:.8rem 1.6rem;border:2px solid #005484;border-radius:30px;color:#005484;font-weight:bold;text-decoration:none;font-size:1.6rem;">Oven cleaning in Hook</a></li>
